@@ -1,4 +1,5 @@
-# Krishi Sahayak
+# Amit kumar
+
 
 Offline crop disease advisor built for the Snapdragon HP AI PC challenge. Basically the idea is: a farmer takes a photo of a sick-looking leaf, points a mic at it and asks a question, and gets back spoken advice — without needing internet at all. Everything runs on-device using the NPU on Snapdragon-powered HP laptops.
 
